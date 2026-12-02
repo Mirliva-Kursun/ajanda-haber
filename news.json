@@ -3526,5 +3526,103 @@
     "s": "TechCrunch"
    }
   ]
+ },
+ "2026-12-02": {
+  "ai": [
+   {
+    "t": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "OpenAI just dropped the cost of Dots by $80 a month",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "s": "The Verge"
+   },
+   {
+    "t": "AWS is making Anthropic Claude available on-premises for the first time",
+    "u": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "u": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "s": "The Verge"
+   },
+   {
+    "t": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "u": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Will Congress hunt Jensen Huang for sport?",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "OpenAI just dropped the cost of Dots by $80 a month",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "s": "The Verge"
+   },
+   {
+    "t": "AI Has So Many Problems. Local AI Might Solve Them All",
+    "u": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "s": "Wired"
+   },
+   {
+    "t": "The Kindle Scribe will clean up your handwriting with a new update",
+    "u": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+    "s": "The Verge"
+   },
+   {
+    "t": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+    "u": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "s": "Wired"
+   },
+   {
+    "t": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+    "u": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+    "s": "The Verge"
+   },
+   {
+    "t": "Trump Media Is in a World of Trouble",
+    "u": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "İflas eden Character.AI, 21 milyon kullanıcının verilerini 10 milyon dolara satabilir",
+    "u": "https://webrazzi.com/2026/12/02/iflas-eden-character-ai-21-milyon-kullanicinin-verilerini-10-milyon-dolara-satabilir/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "u": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Eon, 7 milyar dolar değerleme üzerinden 250 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/02/eon-7-milyar-dolar-degerleme-uzerinden-250-milyon-dolar-yatirim-aldi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "AI data startup Eon raises $250M at $7B valuation",
+    "u": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Spotify Wrapped 2026 yayınlandı",
+    "u": "https://webrazzi.com/2026/12/02/spotify-wrapped-2026-yayinlandi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Pure raises $12.5 million to build a modern market for precious metals",
+    "u": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+    "s": "TechCrunch"
+   }
+  ]
  }
 }
