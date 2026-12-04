@@ -3726,40 +3726,50 @@
  "2026-12-04": {
   "ai": [
    {
+    "t": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "u": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "u": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "s": "The Verge"
+   },
+   {
+    "t": "The biggest obstacle to runaway AI is paying for compute",
+    "u": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "DoorDash systems were hacked using ‘automated AI tools’",
+    "u": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "s": "The Verge"
+   },
+   {
     "t": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "u": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
     "s": "TechCrunch"
    },
    {
-    "t": "Silicon Valley, is this your king?",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-    "s": "The Verge"
-   },
-   {
-    "t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "u": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Rumors of the encryption AI apocalypse keep coming",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "s": "The Verge"
-   },
-   {
-    "t": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "u": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "t": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "u": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
     "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-    "u": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "t": "The Verge’s 2026 holiday gift guide",
+    "u": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "s": "The Verge"
+   },
+   {
+    "t": "Jensen Huang’s Testimony Was an Embarrassment",
+    "u": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+    "s": "Wired"
+   },
+   {
+    "t": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "u": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
     "s": "The Verge"
    },
    {
@@ -3768,30 +3778,20 @@
     "s": "Wired"
    },
    {
-    "t": "Silicon Valley, is this your king?",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "t": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+    "u": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
     "s": "The Verge"
    },
    {
     "t": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
     "u": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
     "s": "Wired"
-   },
-   {
-    "t": "Rumors of the encryption AI apocalypse keep coming",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "s": "The Verge"
-   },
-   {
-    "t": "The Jensen Huang Scandal Has Only Gotten Worse",
-    "u": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-    "s": "Wired"
    }
   ],
   "girisim": [
    {
-    "t": "Meta, akıllı telefona benzeyen bir cihaz geliştirmeyi değerlendiriyor",
-    "u": "https://webrazzi.com/2026/12/04/meta-akilli-telefona-benzeyen-bir-cihaz-gelistirmeyi-degerlendiriyor/",
+    "t": "Yapay Zeka Gündemi #71",
+    "u": "https://webrazzi.com/2026/12/04/yapay-zeka-gundemi-71/",
     "s": "Webrazzi"
    },
    {
@@ -3800,23 +3800,23 @@
     "s": "TechCrunch"
    },
    {
-    "t": "WhatsApp, kullanıcı adıyla iletişim kurmayı daha güvenli hale getiriyor",
-    "u": "https://webrazzi.com/2026/12/04/whatsapp-kullanici-adiyla-iletisim-kurmayi-daha-guvenli-hale-getiriyor/",
+    "t": "Antidote Health, 1,2 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/04/antidote-health-12-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "T. Rowe Price raises $880M for late-stage startups",
+    "u": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Apple, 2026'nın en iyi uygulama ve oyunlarını açıkladı",
+    "u": "https://webrazzi.com/2026/12/04/apple-2026nin-en-iyi-uygulama-ve-oyunlarini-acikladi/",
     "s": "Webrazzi"
    },
    {
     "t": "Inference startup Baseten raises $3B at $30B valuation",
     "u": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Cognition, 78 milyar dolar değerleme üzerinden 3 milyar doların üzerinde yatırım aldı",
-    "u": "https://webrazzi.com/2026/12/04/cognition-78-milyar-dolar-degerleme-uzerinden-3-milyar-dolarin-uzerinde-yatirim-aldi/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "u": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "s": "TechCrunch"
    }
   ]
