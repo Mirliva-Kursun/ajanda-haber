@@ -3922,13 +3922,23 @@
  "2026-12-06": {
   "ai": [
    {
+    "t": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "u": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Apple could build an App Store for AI agents",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "s": "The Verge"
+   },
+   {
     "t": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "s": "TechCrunch"
    },
    {
-    "t": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "t": "YouTube is demonetizing AI music",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
     "s": "The Verge"
    },
    {
@@ -3937,25 +3947,15 @@
     "s": "TechCrunch"
    },
    {
-    "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "s": "The Verge"
-   },
-   {
-    "t": "Jensen Huang does not recall",
-    "u": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "u": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "t": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
     "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "t": "Apple could build an App Store for AI agents",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
     "s": "The Verge"
    },
    {
@@ -3964,8 +3964,8 @@
     "s": "Wired"
    },
    {
-    "t": "Yo, one of the most pointless apps ever, is back",
-    "u": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+    "t": "The uncredited father of the CD has died",
+    "u": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
     "s": "The Verge"
    },
    {
@@ -3974,8 +3974,8 @@
     "s": "Wired"
    },
    {
-    "t": "Fortnite launches its ‘next era’ with a new way to play",
-    "u": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "t": "YouTube is demonetizing AI music",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
     "s": "The Verge"
    },
    {
@@ -3991,8 +3991,8 @@
     "s": "Webrazzi"
    },
    {
-    "t": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "u": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "t": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "u": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "s": "TechCrunch"
    },
    {
@@ -4001,8 +4001,8 @@
     "s": "Webrazzi"
    },
    {
-    "t": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "u": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+    "t": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "u": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
     "s": "TechCrunch"
    },
    {
@@ -4011,8 +4011,8 @@
     "s": "Webrazzi"
    },
    {
-    "t": "T. Rowe Price raises $880M for late-stage startups",
-    "u": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "t": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "u": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
     "s": "TechCrunch"
    }
   ]
