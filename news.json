@@ -4506,5 +4506,103 @@
     "s": "TechCrunch"
    }
   ]
+ },
+ "2026-12-12": {
+  "ai": [
+   {
+    "t": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "u": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "s": "The Verge"
+   },
+   {
+    "t": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "u": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "s": "The Verge"
+   },
+   {
+    "t": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "u": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "The minimalist phones are starting to figure it out",
+    "u": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+    "u": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+    "s": "The Verge"
+   },
+   {
+    "t": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+    "u": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+    "s": "Wired"
+   },
+   {
+    "t": "Matic is making a robot with arms",
+    "u": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+    "s": "The Verge"
+   },
+   {
+    "t": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "u": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "s": "Wired"
+   },
+   {
+    "t": "The Verge’s 2026 holiday gift guide",
+    "u": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "s": "The Verge"
+   },
+   {
+    "t": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "u": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Oyunlaştırma odaklı müşteri sadakati platformu: Kaizen Loyalty",
+    "u": "https://webrazzi.com/2026/12/11/oyunlastirma-odakli-musteri-sadakati-platformu-kaizen-loyalty/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "u": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Anthropic, yapay zeka risk değerlendirmesini güncelledi: Yeni modelin eğitimi ertelendi",
+    "u": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+    "u": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/11/rogo-3-75-milyar-dolar-degerleme-uzerinden-400-milyon-dolar-yatirim-aldi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "u": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+    "s": "TechCrunch"
+   }
+  ]
  }
 }
