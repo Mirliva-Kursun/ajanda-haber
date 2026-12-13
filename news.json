@@ -4604,5 +4604,103 @@
     "s": "TechCrunch"
    }
   ]
+ },
+ "2026-12-13": {
+  "ai": [
+   {
+    "t": "Google may have paused its work with data labeling startup Mercor",
+    "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Researchers derailed AI cyberattacks with video games",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "s": "The Verge"
+   },
+   {
+    "t": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "OpenAI’s new water and power numbers are missing the big picture",
+    "u": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "s": "The Verge"
+   },
+   {
+    "t": "OpenAI reportedly sees major revenue slowdown",
+    "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "AI fan films have none of their low-budget predecessors’ human charm",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "Researchers derailed AI cyberattacks with video games",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "s": "The Verge"
+   },
+   {
+    "t": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+    "u": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+    "s": "Wired"
+   },
+   {
+    "t": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+    "u": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+    "s": "The Verge"
+   },
+   {
+    "t": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "u": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "s": "Wired"
+   },
+   {
+    "t": "OpenAI’s new water and power numbers are missing the big picture",
+    "u": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "s": "The Verge"
+   },
+   {
+    "t": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "u": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Oyunlaştırma odaklı müşteri sadakati platformu: Kaizen Loyalty",
+    "u": "https://webrazzi.com/2026/12/11/oyunlastirma-odakli-musteri-sadakati-platformu-kaizen-loyalty/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "u": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Anthropic, yapay zeka risk değerlendirmesini güncelledi: Yeni modelin eğitimi ertelendi",
+    "u": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+    "u": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/11/rogo-3-75-milyar-dolar-degerleme-uzerinden-400-milyon-dolar-yatirim-aldi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "u": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+    "s": "TechCrunch"
+   }
+  ]
  }
 }
