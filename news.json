@@ -5098,7 +5098,17 @@
  "2026-12-18": {
   "ai": [
    {
-    "t": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "t": "OpenAI adds live video chat to ChatGPT",
+    "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "s": "The Verge"
+   },
+   {
+    "t": "Thinking Machines launches its real-time AI model in limited preview",
     "u": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "s": "TechCrunch"
    },
@@ -5116,22 +5126,22 @@
     "t": "Congress found a guy they’re madder at than Jensen Huang",
     "u": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
     "s": "The Verge"
-   },
-   {
-    "t": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "u": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "t": "Amazon’s latest streaming sticks are over 50 percent off right now",
+    "u": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+    "s": "The Verge"
+   },
+   {
+    "t": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "u": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "s": "Wired"
+   },
+   {
+    "t": "007 First Light is getting a sequel",
+    "u": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
     "s": "The Verge"
    },
    {
@@ -5140,30 +5150,20 @@
     "s": "Wired"
    },
    {
-    "t": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-    "u": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+    "t": "The Snap Specs are a disaster",
+    "u": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
     "s": "The Verge"
    },
    {
     "t": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
     "u": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
     "s": "Wired"
-   },
-   {
-    "t": "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "u": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-    "s": "The Verge"
-   },
-   {
-    "t": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-    "u": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-    "s": "Wired"
    }
   ],
   "girisim": [
    {
-    "t": "Anthropic'ten Claude'un bilimsel hipotezlerini araştıracak bilim insanlarına 100 milyon dolarlık destek",
-    "u": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/",
+    "t": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/18/yapay-zeka-destekli-fintech-girisimi-crux-100-milyon-dolar-yatirim-aldi/",
     "s": "Webrazzi"
    },
    {
@@ -5172,8 +5172,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "Perplexity, Claude Code ve Cursor'a rakip kodlama agent'ını tanıttı",
-    "u": "https://webrazzi.com/2026/12/18/perplexity-claude-code-ve-cursora-rakip-kodlama-agentini-tanitti/",
+    "t": "Google, Finance uygulamasını iPhone için dünya genelinde kullanıma sundu",
+    "u": "https://webrazzi.com/2026/12/18/google-finance-uygulamasini-iphone-icin-dunya-genelinde-kullanima-sundu/",
     "s": "Webrazzi"
    },
    {
@@ -5182,8 +5182,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "Anthropic, Claude'a uygulamalar arası sesli yazma ve canlı çeviri özellikleri ekledi",
-    "u": "https://webrazzi.com/2026/12/18/anthropic-claudea-uygulamalar-arasi-sesli-yazma-ve-canli-ceviri-ozellikleri-ekledi/",
+    "t": "Lovable ile artık iOS ve Android uygulamaları geliştirilebiliyor",
+    "u": "https://webrazzi.com/2026/12/18/lovable-ile-artik-ios-ve-android-uygulamalari-gelistirilebiliyor/",
     "s": "Webrazzi"
    },
    {
