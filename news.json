@@ -5486,5 +5486,103 @@
     "s": "TechCrunch"
    }
   ]
+ },
+ "2026-12-22": {
+  "ai": [
+   {
+    "t": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "u": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Anthropic debuts new models with controversial restrictions on AI research",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "s": "The Verge"
+   },
+   {
+    "t": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "u": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "s": "The Verge"
+   },
+   {
+    "t": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "u": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Instinct is the first AI agent given access to Amazon listings",
+    "u": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "u": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "s": "The Verge"
+   },
+   {
+    "t": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "u": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "s": "Wired"
+   },
+   {
+    "t": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "u": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "s": "The Verge"
+   },
+   {
+    "t": "2026 Was the Year of ‘Too Big to Fire’",
+    "u": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+    "s": "Wired"
+   },
+   {
+    "t": "Anthropic debuts new models with controversial restrictions on AI research",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "s": "The Verge"
+   },
+   {
+    "t": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "u": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+    "u": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+    "u": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
+    "u": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "u": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
+    "u": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Mercor acknowledges customers paused projects after security incident",
+    "u": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "s": "TechCrunch"
+   }
+  ]
  }
 }
