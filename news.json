@@ -5392,6 +5392,26 @@
  "2026-12-21": {
   "ai": [
    {
+    "t": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "u": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Instinct is the first AI agent given access to Amazon listings",
+    "u": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "s": "The Verge"
+   },
+   {
+    "t": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "u": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "When we look at AI all we see is ourselves",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "s": "The Verge"
+   },
+   {
     "t": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "u": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "s": "TechCrunch"
@@ -5400,64 +5420,44 @@
     "t": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
     "s": "The Verge"
-   },
-   {
-    "t": "‘Dune’ director says ‘there’s no AI in the film’",
-    "u": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "s": "The Verge"
-   },
-   {
-    "t": "US Senate passes new chip export controls",
-    "u": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "The year AI got better, and the backlash got worse",
-    "u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "t": "Instinct is the first AI agent given access to Amazon listings",
+    "u": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "s": "The Verge"
+   },
+   {
+    "t": "2026 Was the Year of ‘Too Big to Fire’",
+    "u": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+    "s": "Wired"
+   },
+   {
+    "t": "When we look at AI all we see is ourselves",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "s": "The Verge"
+   },
+   {
+    "t": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "u": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "s": "Wired"
+   },
+   {
+    "t": "We’re getting a Halo movie and Warcraft TV series",
+    "u": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
     "s": "The Verge"
    },
    {
     "t": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
     "u": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
     "s": "Wired"
-   },
-   {
-    "t": "The Verge’s 2026 holiday gift guide",
-    "u": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-    "s": "The Verge"
-   },
-   {
-    "t": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "u": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "s": "Wired"
-   },
-   {
-    "t": "Sonos’ original Ace headphones are a great buy at $120 off",
-    "u": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-    "s": "The Verge"
-   },
-   {
-    "t": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-    "u": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "s": "Wired"
    }
   ],
   "girisim": [
    {
-    "t": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı",
-    "u": "https://webrazzi.com/2026/12/18/yapay-zeka-destekli-fintech-girisimi-crux-100-milyon-dolar-yatirim-aldi/",
+    "t": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
+    "u": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
     "s": "Webrazzi"
    },
    {
@@ -5466,8 +5466,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "Google, Finance uygulamasını iPhone için dünya genelinde kullanıma sundu",
-    "u": "https://webrazzi.com/2026/12/18/google-finance-uygulamasini-iphone-icin-dunya-genelinde-kullanima-sundu/",
+    "t": "Google, kodlama ve yüksek hacimli işlemlere odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı",
+    "u": "https://webrazzi.com/2026/12/21/google-kodlama-ve-yuksek-hacimli-islemlere-odaklanan-yeni-yapay-zeka-modeli-gemini-heliumu-tanitti/",
     "s": "Webrazzi"
    },
    {
@@ -5476,8 +5476,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "Lovable ile artık iOS ve Android uygulamaları geliştirilebiliyor",
-    "u": "https://webrazzi.com/2026/12/18/lovable-ile-artik-ios-ve-android-uygulamalari-gelistirilebiliyor/",
+    "t": "OpenAI'ın yapay zeka ajanları kendi şiirleriyle eğittikleri dil modelini \"kızları\" olarak tanımladı",
+    "u": "https://webrazzi.com/2026/12/21/openaiin-yapay-zeka-ajanlari-kendi-siirleriyle-egittikleri-dil-modelini-kizlari-olarak-tanimladi/",
     "s": "Webrazzi"
    },
    {
