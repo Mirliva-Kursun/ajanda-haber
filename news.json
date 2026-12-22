@@ -5490,40 +5490,40 @@
  "2026-12-22": {
   "ai": [
    {
-    "t": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "u": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "t": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "u": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "u": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "s": "The Verge"
+   },
+   {
+    "t": "Are we in the middle of the next crypto war?",
+    "u": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Meta Muses can now talk to each other",
+    "u": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "s": "The Verge"
+   },
+   {
+    "t": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
     "s": "TechCrunch"
    },
    {
     "t": "Nvidia scandal propels Congress to crack down on chip exports",
     "u": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "s": "The Verge"
-   },
-   {
-    "t": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Anthropic debuts new models with controversial restrictions on AI research",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "s": "The Verge"
-   },
-   {
-    "t": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "u": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "u": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
     "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "Nvidia scandal propels Congress to crack down on chip exports",
-    "u": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "t": "Amazon is now knocking more than 80 percent off select streaming services",
+    "u": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
     "s": "The Verge"
    },
    {
@@ -5532,8 +5532,8 @@
     "s": "Wired"
    },
    {
-    "t": "Congress approves warrantless surveillance — but swears change is coming",
-    "u": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "t": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "u": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
     "s": "The Verge"
    },
    {
@@ -5542,8 +5542,8 @@
     "s": "Wired"
    },
    {
-    "t": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "u": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "t": "Cheap stuff that doesn’t suck, take 4",
+    "u": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
     "s": "The Verge"
    },
    {
@@ -5554,8 +5554,8 @@
   ],
   "girisim": [
    {
-    "t": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
-    "u": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+    "t": "Paribu Art'ın yapay zeka destekli yaratıcı üretim süreçleri Webrazzi Sessions: Builders'ta konuşuldu",
+    "u": "https://webrazzi.com/2026/12/22/paribu-art-in-yapay-zeka-destekli-yaratici-uretim-surecleri-webrazzi-sessions-builders-ta-konusuldu/",
     "s": "Webrazzi"
    },
    {
@@ -5564,8 +5564,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
-    "u": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
+    "t": "Yapay zeka Paribu'nun şirket içi yazılım geliştirme süreçlerini nasıl değiştirdi?",
+    "u": "https://webrazzi.com/2026/12/22/yapay-zeka-paribu-nun-sirket-ici-yazilim-gelistirme-sureclerini-nasil-degistirdi/",
     "s": "Webrazzi"
    },
    {
@@ -5574,8 +5574,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
-    "u": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
+    "t": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+    "u": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
     "s": "Webrazzi"
    },
    {
