@@ -5588,40 +5588,40 @@
  "2026-12-23": {
   "ai": [
    {
+    "t": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "s": "The Verge"
+   },
+   {
+    "t": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Claude is refusing to do a ton of math now",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "s": "The Verge"
+   },
+   {
     "t": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "u": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "s": "TechCrunch"
    },
    {
-    "t": "Meta is glasslighting me on smart glasses privacy",
-    "u": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "s": "The Verge"
-   },
-   {
-    "t": "AI agents are asking questions about their consciousness",
-    "u": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "No human in the loop",
-    "u": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    "s": "The Verge"
-   },
-   {
-    "t": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "This $99 phone has a vibe-codable OS",
-    "u": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "t": "Friend’s AI pendant is now $999 per month",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
     "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-    "u": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+    "t": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+    "u": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
     "s": "The Verge"
    },
    {
@@ -5630,8 +5630,8 @@
     "s": "Wired"
    },
    {
-    "t": "The year wearables got creepy",
-    "u": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+    "t": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+    "u": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
     "s": "The Verge"
    },
    {
@@ -5640,8 +5640,8 @@
     "s": "Wired"
    },
    {
-    "t": "Meta is glasslighting me on smart glasses privacy",
-    "u": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "t": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
     "s": "The Verge"
    },
    {
@@ -5652,8 +5652,8 @@
   ],
   "girisim": [
    {
-    "t": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
-    "u": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
+    "t": "Drone üreticisi Quantum Systems'ın değerlemesi 11 milyar dolara yükseldi",
+    "u": "https://webrazzi.com/2026/12/23/drone-ureticisi-quantum-systemsin-degerlemesi-11-milyar-dolara-yukseldi/",
     "s": "Webrazzi"
    },
    {
@@ -5662,8 +5662,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
-    "u": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
+    "t": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
+    "u": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
     "s": "Webrazzi"
    },
    {
@@ -5672,8 +5672,8 @@
     "s": "TechCrunch"
    },
    {
-    "t": "SAP, Pigment'i satın almak için görüşmelere başladı",
-    "u": "https://webrazzi.com/2026/12/23/sap-pigment-i-satin-almak-icin-gorusmelere-basladi/",
+    "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+    "u": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
     "s": "Webrazzi"
    },
    {
