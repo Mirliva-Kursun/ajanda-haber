@@ -5682,5 +5682,103 @@
     "s": "TechCrunch"
    }
   ]
+ },
+ "2026-12-24": {
+  "ai": [
+   {
+    "t": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "s": "The Verge"
+   },
+   {
+    "t": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Claude is refusing to do a ton of math now",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "s": "The Verge"
+   },
+   {
+    "t": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Friend’s AI pendant is now $999 per month",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "u": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "s": "The Verge"
+   },
+   {
+    "t": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "u": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "s": "Wired"
+   },
+   {
+    "t": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "u": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "s": "The Verge"
+   },
+   {
+    "t": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+    "u": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+    "s": "Wired"
+   },
+   {
+    "t": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+    "u": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+    "s": "The Verge"
+   },
+   {
+    "t": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "u": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Drone üreticisi Quantum Systems'ın değerlemesi 11 milyar dolara yükseldi",
+    "u": "https://webrazzi.com/2026/12/23/drone-ureticisi-quantum-systemsin-degerlemesi-11-milyar-dolara-yukseldi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+    "u": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
+    "u": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "u": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+    "u": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Mercor acknowledges customers paused projects after security incident",
+    "u": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "s": "TechCrunch"
+   }
+  ]
  }
 }
