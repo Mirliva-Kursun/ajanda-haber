@@ -1,102 +1,4 @@
 {
- "2026-10-28": {
-  "ai": [
-   {
-    "t": "Anthropic just launched tools to show companies what their AI spending is buying",
-    "u": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
-    "u": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-    "s": "The Verge"
-   },
-   {
-    "t": "Wiz’s CTO on PHP2Shell and the coming ‘vulnpocalypse’",
-    "u": "https://techcrunch.com/video/wizs-cto-on-php2shell-and-the-coming-vulnpocalypse/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Microsoft is ending Copilot support on smart TVs",
-    "u": "https://www.theverge.com/tech/1021143/microsoft-lg-samsung-copilot-ai-assistant-smart-tvs-ending",
-    "s": "The Verge"
-   },
-   {
-    "t": "The ‘Vulnpocalypse’ is coming for the internet’s aging code, says Wiz’s CTO",
-    "u": "https://techcrunch.com/podcast/the-vulnpocalypse-is-coming-for-the-internets-aging-code-says-wizs-cto/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Chrome’s enhanced autofill can now pull info from Gmail to help you fill out forms",
-    "u": "https://www.theverge.com/tech/1020626/chrome-enhanced-autofill-gmail-forms-gemini-personal-intelligence",
-    "s": "The Verge"
-   }
-  ],
-  "tek": [
-   {
-    "t": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
-    "u": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-    "s": "The Verge"
-   },
-   {
-    "t": "I Put a Bunch of AI Agents in Charge of a Fantasy Soccer Team. They’re Not Better Than Humans—Yet",
-    "u": "https://www.wired.com/story/i-put-ai-agents-in-charge-of-a-fantasy-team/",
-    "s": "Wired"
-   },
-   {
-    "t": "Foreign gadget bans: all the news about the FCC’s clampdown on Chinese tech",
-    "u": "https://www.theverge.com/policy/1019851/fcc-foreign-gadget-ban-drone-robot-roomba-storystream",
-    "s": "The Verge"
-   },
-   {
-    "t": "Should AI Decide Your Court Case? This Judge Says Yes",
-    "u": "https://www.wired.com/story/geoffrey-vos-uk-judge-ai-legal-profession-challenges/",
-    "s": "Wired"
-   },
-   {
-    "t": "Hands-on with the new OLED iPad Mini",
-    "u": "https://www.theverge.com/tech/1017932/hands-on-ipad-mini-8th-generation-pro-and-tell",
-    "s": "The Verge"
-   },
-   {
-    "t": "Anthropic Says It Will Revolutionize Biology—Some Day",
-    "u": "https://www.wired.com/story/anthropic-says-it-will-revolutionize-biology-some-day/",
-    "s": "Wired"
-   }
-  ],
-  "girisim": [
-   {
-    "t": "Apple, dokunmatik OLED ekranlı MacBook Pro'yu tanıttı: Türkiye fiyatı 199.999 TL'den başlıyor",
-    "u": "https://webrazzi.com/2026/10/28/apple-dokunmatik-oled-ekranli-macbook-proyu-tanitti-turkiye-fiyati-199999-tlden-basliyor/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Wiz’s CTO on PHP2Shell and the coming ‘vulnpocalypse’",
-    "u": "https://techcrunch.com/video/wizs-cto-on-php2shell-and-the-coming-vulnpocalypse/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Guidewire, yapay zeka girişimi Hyperexponential'ı 1,7 milyar dolara satın alıyor",
-    "u": "https://webrazzi.com/2026/10/28/guidewire-yapay-zeka-girisimi-hyperexponentiali-17-milyar-dolara-satin-aliyor/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "The ‘Vulnpocalypse’ is coming for the internet’s aging code, says Wiz’s CTO",
-    "u": "https://techcrunch.com/podcast/the-vulnpocalypse-is-coming-for-the-internets-aging-code-says-wizs-cto/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "AIOps: Tech ekibinin 20 yıllık kıdemli mimarı",
-    "u": "https://webrazzi.com/2026/10/28/aiops-tech-ekibinin-20-yillik-kidemli-mimari/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "7 days until TechCrunch Founder Summit: Save up to $100 on your pass before doors open",
-    "u": "https://techcrunch.com/2026/10/28/7-days-until-techcrunch-founder-summit-save-up-to-100-before-doors-open/",
-    "s": "TechCrunch"
-   }
-  ]
- },
  "2026-10-29": {
   "ai": [
    {
@@ -5904,6 +5806,104 @@
    {
     "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+    "u": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+    "s": "The Verge"
+   },
+   {
+    "t": "Vibe Printing Is the Future of Manufacturing",
+    "u": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "s": "Wired"
+   },
+   {
+    "t": "How China’s EVs became an existential threat to the US",
+    "u": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "s": "The Verge"
+   },
+   {
+    "t": "Social Media Is Experiencing Its Big Tobacco Moment",
+    "u": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+    "s": "Wired"
+   },
+   {
+    "t": "One company says Congress just gave it a green light for deep-sea mining",
+    "u": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "s": "The Verge"
+   },
+   {
+    "t": "Prediction Markets Are Ruining Reality TV",
+    "u": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
+    "u": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip satın alması bekleniyor",
+    "u": "https://webrazzi.com/2026/12/25/spacexin-2027de-nvidiadan-250-milyar-dolarlik-cip-satin-almasi-bekleniyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor",
+    "u": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   }
+  ]
+ },
+ "2026-12-28": {
+  "ai": [
+   {
+    "t": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Jensen Huang and the dark side of the founder myth",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "s": "The Verge"
+   },
+   {
+    "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "s": "The Verge"
+   },
+   {
+    "t": "Asia-Pacific ends 2026 on high cyber alert",
+    "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
     "s": "TechCrunch"
    },
    {
