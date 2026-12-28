@@ -1,102 +1,4 @@
 {
- "2026-10-29": {
-  "ai": [
-   {
-    "t": "Granola crunches up a dictation feature to compete with Wispr",
-    "u": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Microsoft’s AI future has fewer jobs",
-    "u": "https://www.theverge.com/tech/1022023/microsoft-exit-offer-layoffs-notepad",
-    "s": "The Verge"
-   },
-   {
-    "t": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity",
-    "u": "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "The NYT Cooking app is testing AI recipe modifications",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1022193/nyt-cooking-app-ai-recipe-modification-tool",
-    "s": "The Verge"
-   },
-   {
-    "t": "US investigated Chinese spy plot aimed at Nvidia CEO",
-    "u": "https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Anthropic is asking Wall Street to believe in AGI",
-    "u": "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
-    "s": "The Verge"
-   }
-  ],
-  "tek": [
-   {
-    "t": "Ikea’s colorful donut-shaped smart lamp is $20 off",
-    "u": "https://www.theverge.com/gadgets/1022440/ikea-varmblixt-smart-lamp-deal-sale",
-    "s": "The Verge"
-   },
-   {
-    "t": "The ‘Pain in the Ass’ Math That Could Save Vibe Coding From Itself",
-    "u": "https://www.wired.com/story/software-verification-is-the-hot-new-answer-to-the-ai-safety-crisis/",
-    "s": "Wired"
-   },
-   {
-    "t": "Apple’s new laptop supports one of the coolest features for color pros",
-    "u": "https://www.theverge.com/1022347/apple-macbook-supports-new-cmf",
-    "s": "The Verge"
-   },
-   {
-    "t": "Mistral Says Its AI Model ‘Le Chonk’ Has Leapfrogged China in the Open-Weight Race",
-    "u": "https://www.wired.com/story/mistral-says-le-chonk-surpasses-chinese-models-cybersecurity/",
-    "s": "Wired"
-   },
-   {
-    "t": "Utah charges Kalshi and its CEO with illegally promoting online gambling",
-    "u": "https://www.theverge.com/policy/1022400/utah-kalshi-criminal-charges",
-    "s": "The Verge"
-   },
-   {
-    "t": "I Put a Bunch of AI Agents in Charge of a Fantasy Soccer Team. They’re Not Better Than Humans—Yet",
-    "u": "https://www.wired.com/story/i-put-ai-agents-in-charge-of-a-fantasy-team/",
-    "s": "Wired"
-   }
-  ],
-  "girisim": [
-   {
-    "t": "Apple, dokunmatik OLED ekranlı MacBook Pro'yu tanıttı: Türkiye fiyatı 199.999 TL'den başlıyor",
-    "u": "https://webrazzi.com/2026/10/28/apple-dokunmatik-oled-ekranli-macbook-proyu-tanitti-turkiye-fiyati-199999-tlden-basliyor/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Ex-Palantir execs launch Dream with $17M from a16z to build AI world models for construction",
-    "u": "https://techcrunch.com/2026/10/29/ex-palantir-execs-launch-dream-with-17m-from-a16z-to-build-ai-world-models-for-construction/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Guidewire, yapay zeka girişimi Hyperexponential'ı 1,7 milyar dolara satın alıyor",
-    "u": "https://webrazzi.com/2026/10/28/guidewire-yapay-zeka-girisimi-hyperexponentiali-17-milyar-dolara-satin-aliyor/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Agent identity startup Mintive lands Cowboy Ventures, Coatue, angels Jeff Dean, Andrej Karpathy",
-    "u": "https://techcrunch.com/2026/10/29/agent-identity-startup-mintive-lands-cowboy-ventures-coatue-angels-jeff-dean-andrej-karpathy/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "AIOps: Tech ekibinin 20 yıllık kıdemli mimarı",
-    "u": "https://webrazzi.com/2026/10/28/aiops-tech-ekibinin-20-yillik-kidemli-mimari/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Who will you learn from in 6 days at TechCrunch Founder Summit? Meet the founders and investors taking the stages",
-    "u": "https://techcrunch.com/2026/10/29/who-will-you-learn-from-in-6-days-at-techcrunch-founder-summit-meet-the-founders-and-investors-taking-the-stage/",
-    "s": "TechCrunch"
-   }
-  ]
- },
  "2026-10-30": {
   "ai": [
    {
@@ -5973,6 +5875,104 @@
    {
     "t": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
     "u": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   }
+  ]
+ },
+ "2026-12-29": {
+  "ai": [
+   {
+    "t": "Can a word-guessing game keep AI under control?",
+    "u": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "s": "The Verge"
+   },
+   {
+    "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "I’m ready to hand my inbox over to AI",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "s": "The Verge"
+   },
+   {
+    "t": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "The year AI broke our faith in the written world",
+    "u": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "u": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "s": "The Verge"
+   },
+   {
+    "t": "Math Drama Is Officially the Sexiest Drama",
+    "u": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "s": "Wired"
+   },
+   {
+    "t": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "u": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "s": "The Verge"
+   },
+   {
+    "t": "Vibe Printing Is the Future of Manufacturing",
+    "u": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "s": "Wired"
+   },
+   {
+    "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "s": "The Verge"
+   },
+   {
+    "t": "Social Media Is Experiencing Its Big Tobacco Moment",
+    "u": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor",
+    "u": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Canva: Tüketicilerin yüzde 74'ü yapay zeka üretimi görsellere ilgi göstermiyor",
+    "u": "https://webrazzi.com/2026/12/28/canva-tuketicilerin-yuzde-74-u-yapay-zeka-uretimi-gorsellere-ilgi-gostermiyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
     "s": "TechCrunch"
    }
   ]
