@@ -5882,40 +5882,40 @@
  "2026-12-29": {
   "ai": [
    {
+    "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "PlayStation has been training AI on your personal data for months",
+    "u": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "s": "The Verge"
+   },
+   {
+    "t": "AI will get cheaper to use, and pricier to build, in 2027",
+    "u": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Claude’s office suite is a logical step toward workplace slopification",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "s": "The Verge"
+   },
+   {
     "t": "AI’s gift to workers in 2027 could be more security holes to patch",
     "u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "s": "TechCrunch"
    },
    {
-    "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "s": "The Verge"
-   },
-   {
-    "t": "Can a word-guessing game keep AI under control?",
-    "u": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "I’m ready to hand my inbox over to AI",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-    "s": "The Verge"
-   },
-   {
-    "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "The year AI broke our faith in the written world",
-    "u": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "t": "A guide to Congress’ big plans for Big Tech",
+    "u": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
     "s": "The Verge"
    }
   ],
   "tek": [
    {
-    "t": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "u": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "t": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "u": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
     "s": "The Verge"
    },
    {
@@ -5924,8 +5924,8 @@
     "s": "Wired"
    },
    {
-    "t": "Springer Nature’s websites have been offline for days after a cyberattack",
-    "u": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "t": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+    "u": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
     "s": "The Verge"
    },
    {
@@ -5934,8 +5934,8 @@
     "s": "Wired"
    },
    {
-    "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "t": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "u": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
     "s": "The Verge"
    },
    {
@@ -5946,33 +5946,33 @@
   ],
   "girisim": [
    {
-    "t": "Maçkolik'ten Mynet'i satın almak için 450 milyon TL'lik anlaşma",
-    "u": "https://webrazzi.com/2026/12/29/mackolik-ten-mynet-i-satin-almak-icin-450-milyon-tl-lik-anlasma/",
+    "t": "Tipsy, 1 milyar dolar değerleme üzerinden 30 milyon dolar yatırım aldı",
+    "u": "https://webrazzi.com/2026/12/29/tipsy-1-milyar-dolar-degerleme-uzerinden-30-milyon-dolar-yatirim-aldi/",
     "s": "Webrazzi"
    },
    {
-    "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "s": "TechCrunch"
    },
    {
-    "t": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor",
-    "u": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/",
+    "t": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+    "u": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
     "s": "Webrazzi"
    },
    {
-    "t": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-    "u": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "t": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
     "s": "TechCrunch"
    },
    {
-    "t": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı",
-    "u": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
+    "t": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede",
+    "u": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
     "s": "Webrazzi"
    },
    {
-    "t": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-    "u": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "t": "AI will get cheaper to use, and pricier to build, in 2027",
+    "u": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "s": "TechCrunch"
    }
   ]
