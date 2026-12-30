@@ -1,102 +1,4 @@
 {
- "2026-10-31": {
-  "ai": [
-   {
-    "t": "OpenAI reportedly lowers funding target for new round",
-    "u": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "I built an AI Tamagotchi before Meta could",
-    "u": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-    "s": "The Verge"
-   },
-   {
-    "t": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
-    "u": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Apple Intelligence is finally coming to China with iOS 27.3",
-    "u": "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
-    "s": "The Verge"
-   },
-   {
-    "t": "Ollie, a privacy-focused AI assistant, is shutting down",
-    "u": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Sam Altman says it’s better for RAM to be in a data center than on your desk",
-    "u": "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers",
-    "s": "The Verge"
-   }
-  ],
-  "tek": [
-   {
-    "t": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
-    "u": "https://www.theverge.com/tech/1024091/binance-ceo-90-percent-stolen-crypto",
-    "s": "The Verge"
-   },
-   {
-    "t": "Meta’s Muse Could Upend All Kinds of Businesses. It Hasn’t Yet",
-    "u": "https://www.wired.com/story/metas-muse-could-upend-all-kinds-of-businesses-it-hasnt-yet/",
-    "s": "Wired"
-   },
-   {
-    "t": "Happy Pikmin Day Eve",
-    "u": "https://www.theverge.com/games/1024085/happy-pikmin-day-eve",
-    "s": "The Verge"
-   },
-   {
-    "t": "How a Contractor’s Claude Agent Got Into the Pentagon",
-    "u": "https://www.wired.com/story/uncanny-valley-podcast-how-a-contractors-claude-agent-got-into-the-pentagon/",
-    "s": "Wired"
-   },
-   {
-    "t": "I built an AI Tamagotchi before Meta could",
-    "u": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-    "s": "The Verge"
-   },
-   {
-    "t": "I Spent 30 Minutes With Apple’s CEO. Now I Know Why John Ternus Got the Job",
-    "u": "https://www.wired.com/story/i-spent-30-minutes-with-apples-ceo-now-i-know-why-john-ternus-got-the-job/",
-    "s": "Wired"
-   }
-  ],
-  "girisim": [
-   {
-    "t": "Wabi, 1,25 milyar dolar değerleme üzerinden 55 milyon dolar yatırım aldı",
-    "u": "https://webrazzi.com/2026/10/30/wabi-1-25-milyar-dolar-degerleme-uzerinden-55-milyon-dolar-yatirim-aldi/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Salesforce’s M&A spree continues with a reported $375M deal for defense tech startup Rune",
-    "u": "https://techcrunch.com/2026/10/30/salesforces-ma-spree-continues-with-a-reported-375m-deal-for-defense-tech-startup-rune/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Yapay Zeka Gündemi #67",
-    "u": "https://webrazzi.com/2026/10/30/yapay-zeka-gundemi-67/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "Ollie, a privacy-focused AI assistant, is shutting down",
-    "u": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
-    "s": "TechCrunch"
-   },
-   {
-    "t": "Yapay zeka destekli sağlık teknolojisi girişimi Midstream Health, 20 milyon dolar yatırım aldı",
-    "u": "https://webrazzi.com/2026/10/30/midstream-health-20-milyon-dolar-yatirim-aldi/",
-    "s": "Webrazzi"
-   },
-   {
-    "t": "AI law firm Crosby bids on disintegrating, famed firm Weil Gotshal",
-    "u": "https://techcrunch.com/2026/10/30/ai-law-firm-crosby-bids-on-disintegrating-famed-firm-weil-gotshal/",
-    "s": "TechCrunch"
-   }
-  ]
- },
  "2026-11-01": {
   "ai": [
    {
@@ -5973,6 +5875,104 @@
    {
     "t": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
     "u": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   }
+  ]
+ },
+ "2026-12-31": {
+  "ai": [
+   {
+    "t": "How to get the AI pop-ups in your Google Docs to go away",
+    "u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "s": "The Verge"
+   },
+   {
+    "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "s": "The Verge"
+   },
+   {
+    "t": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "The year AI hacked it all",
+    "u": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "s": "The Verge"
+   }
+  ],
+  "tek": [
+   {
+    "t": "Trump signs ban on prediction market gambling involving war and death",
+    "u": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "s": "The Verge"
+   },
+   {
+    "t": "Math Drama Is Officially the Sexiest Drama",
+    "u": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "s": "Wired"
+   },
+   {
+    "t": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "u": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "s": "The Verge"
+   },
+   {
+    "t": "Vibe Printing Is the Future of Manufacturing",
+    "u": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "s": "Wired"
+   },
+   {
+    "t": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "s": "The Verge"
+   },
+   {
+    "t": "Social Media Is Experiencing Its Big Tobacco Moment",
+    "u": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+    "s": "Wired"
+   }
+  ],
+  "girisim": [
+   {
+    "t": "Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü",
+    "u": "https://webrazzi.com/2026/12/30/microsoft-ai-ceosu-mustafa-suleymanin-2027-yilina-iliskin-15-yapay-zeka-ongorusu/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "u": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Oracle, OpenAI'ın yapay zeka çipleri için 15,7 milyar dolara kadar borçlanacak",
+    "u": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "s": "TechCrunch"
+   },
+   {
+    "t": "Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor",
+    "u": "https://webrazzi.com/2026/12/30/google-2027-de-yapay-zeka-cipi-uretiminde-nvidia-yi-yakalamayi-hedefliyor/",
+    "s": "Webrazzi"
+   },
+   {
+    "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "s": "TechCrunch"
    }
   ]
